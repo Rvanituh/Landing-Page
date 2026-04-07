@@ -76,6 +76,7 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 25px 0 100px 0;
 }
 
 .secondblock p {
@@ -112,3 +113,67 @@ header {
     max-width: 120px;
 }
 
+.thirdblock {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+    padding: 50px 0;
+}
+
+.textblock {
+    flex-basis: 50%;
+}
+
+#assinature {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: end;
+    color: black;
+    font-style: normal;
+}
+
+.fourthblock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+}
+
+.signup {
+    background-color: #3882f6;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    width: 800px;
+    height: 130px;
+    padding: 0 20px;
+}
+
+.signuptext {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #e5e7eb;
+    }
+
+    .signuptext p {
+        padding: 0;
+        margin: 5px;
+    }
+
+    .signup button {
+        background-color: #3882f6;
+        border: solid 1px white;
+        border-radius: 3px;
+        font-size: 14px;
+        color: white;
+        padding: 4px 30px;
+        font-weight: 600;
+    }
